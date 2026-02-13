@@ -1,0 +1,7 @@
+C:\Users\шерстяной батат\Desktop\kollections_HomeWork\kollections_HomeWork\kollections_HomeWork\bin\Debug\kollections_HomeWork.exe.config
+C:\Users\шерстяной батат\Desktop\kollections_HomeWork\kollections_HomeWork\kollections_HomeWork\bin\Debug\kollections_HomeWork.exe
+C:\Users\шерстяной батат\Desktop\kollections_HomeWork\kollections_HomeWork\kollections_HomeWork\bin\Debug\kollections_HomeWork.pdb
+C:\Users\шерстяной батат\Desktop\kollections_HomeWork\kollections_HomeWork\kollections_HomeWork\obj\Debug\kollections_HomeWork.csproj.AssemblyReference.cache
+C:\Users\шерстяной батат\Desktop\kollections_HomeWork\kollections_HomeWork\kollections_HomeWork\obj\Debug\kollections_HomeWork.csproj.CoreCompileInputs.cache
+C:\Users\шерстяной батат\Desktop\kollections_HomeWork\kollections_HomeWork\kollections_HomeWork\obj\Debug\kollections_HomeWork.exe
+C:\Users\шерстяной батат\Desktop\kollections_HomeWork\kollections_HomeWork\kollections_HomeWork\obj\Debug\kollections_HomeWork.pdb
